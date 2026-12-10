@@ -11,7 +11,7 @@ export default function decorate(block) {
     contentRow.classList.add('teaser-content');
 
     const link = contentRow.querySelector('a');
-     if (link) {
+    if (link) {
       link.classList.add('teaser-button');
     }
   }
