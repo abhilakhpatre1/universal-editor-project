@@ -24,7 +24,7 @@
   border-radius: 6px;
 }
 
-@media (max-width: 768px) {
+@media (width <= 768px) {
   .teaser {
     grid-template-columns: 1fr;
   }
